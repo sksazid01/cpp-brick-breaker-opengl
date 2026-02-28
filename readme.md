@@ -1,5 +1,13 @@
 # 🎮 Brick Breaker – OpenGL / GLUT (C++)
 
+## 📺 YouTube Demo
+
+👉 Click the thumbnail below to watch the gameplay demo:
+
+[![Watch the demo](https://img.youtube.com/vi/131ItZBwQIM/maxresdefault.jpg)](https://youtu.be/131ItZBwQIM)
+
+---
+
 A classic **Brick Breaker** (Breakout-style) arcade game built using **C++ and OpenGL (GLUT)**.
 
 This project demonstrates 2D game development concepts such as:
@@ -17,6 +25,12 @@ This project demonstrates 2D game development concepts such as:
 - Bounce the ball to break all bricks.
 - Don’t let the ball fall below the screen!
 - Destroy all bricks to win.
+
+---
+
+## 📸 Screenshots
+
+[![Gameplay Screenshot](game.png)](https://youtu.be/131ItZBwQIM)
 
 ---
 
@@ -87,18 +101,6 @@ g++ main.cpp -lGL -lGLU -lglut -o game
 
 ---
 
-## 📸 Screenshots
-
-*(Add screenshots here)*
-
----
-
-## 📺 YouTube Demo
-
-👉 Watch gameplay here:  
-**[Add Your YouTube Link Here]**
-
----
 
 ## 🚀 Future Improvements
 
